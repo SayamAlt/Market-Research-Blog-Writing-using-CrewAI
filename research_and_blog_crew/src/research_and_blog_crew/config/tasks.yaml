@@ -1,0 +1,16 @@
+report_drafting_task:
+    description: >
+      Based on the input topic: {topic}, generate a detailed and concise report including all the relevant facts and information
+      containing current and future trends in a highly structured way. The word limit of the report should be not more than 2000 words.
+    expected_output: >
+      A detailed and concise report of about 2000 words on {topic}
+    agent: report_generator
+  
+blog_writing_task:
+    description: >
+      Based on the report on {topic}, create a well-written and structured blog post that even a 5 year old child can easily understand.
+      It should contain valid facts and information presented in a concise manner along with a proper and logical heading.
+      The length of the blog post should be not more than 1000 words.
+    expected_output: >
+      A well-written and structured blog post on {topic}
+    agent: blog_writer
